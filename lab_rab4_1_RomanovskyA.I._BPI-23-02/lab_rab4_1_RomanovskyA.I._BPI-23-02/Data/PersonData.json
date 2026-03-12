@@ -1,0 +1,51 @@
+[
+  {
+    "Id": 1,
+    "RoleId": 1,
+    "FirstName": "Иван",
+    "LastName": "Иванов",
+    "Birthday": "01.01.1990"
+  },
+  {
+    "Id": 2,
+    "RoleId": 2,
+    "FirstName": "Петр",
+    "LastName": "Петров",
+    "Birthday": "15.06.1995"
+  },
+  {
+    "Id": 3,
+    "RoleId": 1,
+    "FirstName": "Андрей",
+    "LastName": "Романовский",
+    "Birthday": "02.03.2026"
+  },
+  {
+    "Id": 4,
+    "RoleId": 2,
+    "FirstName": "Владислав",
+    "LastName": "Симонов",
+    "Birthday": "11.11.2025"
+  },
+  {
+    "Id": 5,
+    "RoleId": 3,
+    "FirstName": "ываыва",
+    "LastName": "цукцук",
+    "Birthday": "02.03.2026"
+  },
+  {
+    "Id": 6,
+    "RoleId": 4,
+    "FirstName": "пропро",
+    "LastName": "пропропро",
+    "Birthday": "18.02.2026"
+  },
+  {
+    "Id": 7,
+    "RoleId": 5,
+    "FirstName": "смисмисм",
+    "LastName": "смисми",
+    "Birthday": "10.12.2025"
+  }
+]

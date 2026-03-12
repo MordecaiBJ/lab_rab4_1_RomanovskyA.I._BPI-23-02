@@ -1,0 +1,27 @@
+﻿<Window x:Class="lab_rab4_1_RomanovskyA.I._BPI_23_02.View.WindowRole"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Управление должностями" Height="350" Width="450" WindowStartupLocation="CenterScreen">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <ListView ItemsSource="{Binding ListRole}" SelectedItem="{Binding SelectedRole}">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="ID" DisplayMemberBinding="{Binding Id}" Width="50"/>
+                    <GridViewColumn Header="Название должности" DisplayMemberBinding="{Binding NameRole}" Width="280"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0">
+            <Button Content="Добавить" Command="{Binding AddRole}" Width="85" Margin="5,0"/>
+            <Button Content="Изменить" Command="{Binding EditRole}" Width="85" Margin="5,0"/>
+            <Button Content="Удалить" Command="{Binding DeleteRole}" Width="85" Margin="5,0"/>
+            <Button Content="Закрыть" Click="Button_Click" Width="85" Margin="20,0,0,0"/>
+        </StackPanel>
+    </Grid>
+</Window>
